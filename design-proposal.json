@@ -1,0 +1,13 @@
+{
+  "site": "sunsukoretreat",
+  "industry": "hotel-yoga",
+  "style": { "primary": "#46 Tactile / Textural", "supporting": [], "layout": ["#61 Magazine Grid"], "interaction": ["#73 Morphing UI"] },
+  "fonts": ["Comfortaa"],
+  "palette": ["#75654e", "#f3ece2"],
+  "hero": "drone-view crossfade with slow zoom, lotus-mark watermark, booking strip that writes a WhatsApp enquiry docked on the hero's lower edge",
+  "sections": ["crossfade drone hero with booking strip", "petal-framed photo triptych + welcome facts", "room story switcher grouped by category with thumbnail filmstrip", "restaurant magazine mosaic", "spa split on teak brown with treatment chips", "yoga full-bleed with facts ledger", "retreat package selector with two-column inclusions", "experience bento 4x2 with hover reveal", "two-row drifting gallery strip", "contact split with map + compact footer"],
+  "motifs": ["lotus petal clip-path frames from the logo mark", "faint lotus mark watermark from the logo"],
+  "components": ["BookingStrip", "RoomSwitcher", "PackageSelector", "PetalFrame", "DriftGallery"],
+  "header": "sticky teak-brown bar, logo left, menu right, book button",
+  "footer": "single compact band on teak brown"
+}
